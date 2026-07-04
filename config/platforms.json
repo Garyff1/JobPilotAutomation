@@ -1,0 +1,59 @@
+{
+  "platforms": {
+    "公司官网": {
+      "level": "full_auto_prepare",
+      "allowedFields": [
+        "姓名", "手机号", "邮箱", "求职岗位", "求职城市",
+        "教育背景", "自我介绍", "项目经历摘要", "学历", "工作类型", "经验年限",
+        "LinkedIn Profile", "Country", "Current Location", "Website / Portfolio"
+      ],
+      "blockedFields": [
+        "身份证号", "身份证照片", "银行卡", "详细家庭住址", "紧急联系人", "不确定字段"
+      ],
+      "loginKeywords": ["登录", "login", "sign in", "signin", "扫码登录", "账号登录"],
+      "captchaKeywords": ["验证码", "captcha", "Security Verification", "Cloudflare", "EdgeOne", "滑块验证", "人机验证"],
+      "riskKeywords": ["押金", "收费", "培训贷", "无薪试岗", "银行卡", "身份证照片"]
+    },
+    "智联招聘": {
+      "level": "semi_auto",
+      "allowedFields": [],
+      "blockedFields": ["身份证号", "身份证照片", "银行卡", "详细家庭住址", "紧急联系人"],
+      "loginKeywords": ["登录", "扫码登录", "账号登录"],
+      "captchaKeywords": ["验证码", "滑块验证", "人机验证"],
+      "riskKeywords": ["押金", "收费", "培训贷", "无薪试岗", "银行卡"]
+    },
+    "BOSS直聘": {
+      "level": "semi_auto",
+      "allowedFields": [],
+      "blockedFields": ["身份证号", "身份证照片", "银行卡", "详细家庭住址", "紧急联系人"],
+      "loginKeywords": ["登录", "扫码登录", "账号登录"],
+      "captchaKeywords": ["验证码", "滑块验证", "人机验证"],
+      "riskKeywords": ["押金", "收费", "培训贷", "无薪试岗", "银行卡"]
+    },
+    "猎聘": {
+      "level": "semi_auto",
+      "allowedFields": [],
+      "blockedFields": ["身份证号", "身份证照片", "银行卡", "详细家庭住址", "紧急联系人"],
+      "loginKeywords": ["登录", "扫码登录", "账号登录"],
+      "captchaKeywords": ["验证码", "滑块验证", "人机验证"],
+      "riskKeywords": ["押金", "收费", "培训贷", "无薪试岗", "银行卡"]
+    },
+    "前程无忧": {
+      "level": "semi_auto",
+      "allowedFields": [],
+      "blockedFields": ["身份证号", "身份证照片", "银行卡", "详细家庭住址", "紧急联系人"],
+      "loginKeywords": ["登录", "扫码登录", "账号登录"],
+      "captchaKeywords": ["验证码", "滑块验证", "人机验证"],
+      "riskKeywords": ["押金", "收费", "培训贷", "无薪试岗", "银行卡"]
+    }
+  },
+  "aliases": {
+    "Greenhouse": "公司官网",
+    "Lever": "公司官网",
+    "Workable": "公司官网",
+    "Ashby": "公司官网",
+    "SmartRecruiters": "公司官网",
+    "Greenhouse.io": "公司官网",
+    "company website": "公司官网"
+  }
+}
